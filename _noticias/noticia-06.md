@@ -1,6 +1,6 @@
 ---
 title: Alargamento a vários sensores
-published: false
+published: true
 date: 2026-11-06
 ---
 
