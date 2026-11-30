@@ -31,3 +31,8 @@ defaults:
       type: noticias
     values:
       layout: page
+
+
+exclude:
+  - CLAUDE.md 
+  - /avaliacao.*

@@ -36,7 +36,7 @@ O programa deve cumprir as especificações anteriores, mantendo **exatamente o 
 **Nota:** Estes requisitos só devem ser implementados após a conclusão com sucesso dos requisitos base.
 
 1. Cada função deve ter um comentário curto que descreva o que faz, o que recebe e o que devolve.
-2. Escrever um pequeno conjunto de testes que chame diretamente as funções de conversão, validação e cálculo com valores conhecidos e verifique se os resultados estão corretos (por exemplo, o valor de sensor 523 deve corresponder a 112.96).
+2. Escrever um pequeno conjunto de testes que chame diretamente as funções de conversão, validação e cálculo com valores conhecidos e verifique se os resultados estão corretos (por exemplo, o valor de sensor 523 deve corresponder a 112.92).
 
 ## Exemplo
 
