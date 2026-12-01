@@ -1,0 +1,3 @@
+nao-existe.csv
+tambem-nao-existe.csv
+testes/sprint-08/passo-2/dados-01.csv

@@ -1,0 +1,5 @@
+sensor,instante,valor
+TEMP1,1,234
+FIM
+TEMP1,2,300
+TEMP2,1,433

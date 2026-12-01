@@ -1,0 +1,10 @@
+sensor,instante,valor
+TEMP9,abc,500
+TEMP9,1
+TEMP9
+TEMP9,1,2,300
+TEMP1,abc,500
+TEMP1,1
+TEMP1,1,2,300
+TEMP1,1,234
+FIM

@@ -27,7 +27,7 @@ Ler dados de vários sensores
 Definir características dos sensores
 
 ## Sprint 8 
-Guardar dados que não desaparecem (persistência)
+Ler dados de ficheiros
 
 
 ## Sprint 9 
